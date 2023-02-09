@@ -1,3 +1,5 @@
+##Cookies
+
 | Class | Responsibility | Collaborators |
 |-------|----------------|---------------|
 | Class A | Responsible for task 1 | Class B, Class C |
