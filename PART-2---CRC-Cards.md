@@ -1,3 +1,4 @@
+
 # Player
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -17,8 +18,7 @@
 
 # Owner 
 
-| Responsibilities | Collaborators | Attributes |
-| --- | --- | --- |
-|Remove/ Add QR_Code|QR Code | unique username |
-|Check if QR_Code is valid (if it does not exist in the list)| Player_Profile | contact information |
-|Get highest and lowest scoring QR_Code| Owner | location of the player |
+| Responsibilities | Collaborators |
+| --- | --- |
+|Convert big images to small images before storing |Player |
+|Store images| |
