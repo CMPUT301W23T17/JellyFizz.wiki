@@ -29,8 +29,28 @@
 | Hold geolocation | Player |
 | Hold image of location | Owner |
 |Store the list of player have scanned the QR code| Owner | Comment |
-|Store unique human readable name| Search interface | 
-|Store visual representation of QR code | Playing Interface | 
+|Store unique human readable name|  | 
+|Store visual representation of QR code | | 
 |Store player’s comment on QR codes| | 
 |Mode for recorded data (Public, private)| | 
 
+# Player_Profile
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store unique username and contact information, ID of each device | Player |
+| Visit other player’s profiles | |
+| Search other players by username | |
+
+# Visual System
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Setting the bit to draw the visual system for each of QR code | Public QR_Code (Parent)|
+
+# Comment
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store unique username and contact information, ID of each device | Player |
+| Store the comment of player in specific QR code| QR_code |
