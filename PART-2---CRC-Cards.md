@@ -1,8 +1,9 @@
+
 # Player
-| Responsibilities | Collaborators | Attributes |
+| Responsibilities | Collaborators |
 | --- | --- | --- |
-|Remove/ Add QR_Code|QR Code | unique username |
-|Check if QR_Code is valid (if it does not exist in the list)| Player_Profile | contact information |
+|Remove/ Add QR_Code|QR Code |
+|Check if QR_Code is valid (if it does not exist in the list)| Player_Profile |
 |Get highest and lowest scoring QR_Code| Owner | location of the player |
 |Get sum of score of QR_Code / total number of QR_Code| Search interface | |
 |Search nearby QR codes by using geolocation (regardless if they have never been scanned before)| Playing Interface | |
@@ -15,4 +16,11 @@
 |Search functionality of QR codes and other players| | |
 |Scan QR codes and recode a photo of the location or object, and the geolocation of the location or object| | |
 
+# Owner 
+
+| Responsibilities | Collaborators | Attributes |
+| --- | --- | --- |
+|Remove/ Add QR_Code|QR Code | unique username |
+|Check if QR_Code is valid (if it does not exist in the list)| Player_Profile | contact information |
+|Get highest and lowest scoring QR_Code| Owner | location of the player |
 
