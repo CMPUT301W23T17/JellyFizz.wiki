@@ -1,6 +1,6 @@
 # Player
 | Responsibilities | Collaborators |
-| --- | --- | --- |
+| --- | --- |
 |Remove/ Add QR_Code|QR Code |
 |Check if QR_Code is valid (if it does not exist in the list)| Player_Profile |
 |Get highest and lowest scoring QR_Code| Owner | location of the player |
