@@ -22,3 +22,15 @@
 | --- | --- |
 |Convert big images to small images before storing |Player |
 |Store images| |
+
+# QR_Code
+| Responsibilities | Collaborators |
+| --- | --- |
+| Hold geolocation | Player |
+| Hold image of location | Owner |
+|Store the list of player have scanned the QR code| Owner | Comment |
+|Store unique human readable name| Search interface | 
+|Store visual representation of QR code | Playing Interface | 
+|Store player’s comment on QR codes| | 
+|Mode for recorded data (Public, private)| | 
+
