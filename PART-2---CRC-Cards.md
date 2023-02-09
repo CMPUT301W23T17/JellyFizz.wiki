@@ -1,17 +1,9 @@
-##Cookies
-
-| Responsibility | Collaborators |
-|-------|----------------|---------------|
-| Responsible for task 1 | Class B, Class C |
-| Responsible for task 2 | Class A, Class C |
-| Responsible for task 3 | Class A, Class B |
-
-
-##Cookies
-
-| Responsibility | Collaborators |
-|-------|----------------|---------------|
-| Responsible for task 1 | Class B, Class C |
-| Responsible for task 2 | Class A, Class C |
-| Responsible for task 3 | Class A, Class B |
+| Class: Order |
+| --- |
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keep track of items and quantities in an order | Item |
+| Calculate the total cost of an order | Shopping Cart |
+| Provide a method for adding items to the order |  |
+| Provide a method for removing items from the order |  |
 
