@@ -1,5 +1,4 @@
-
-**Player**
+# Player
 | Responsibilities | Collaborators | Attributes |
 | --- | --- | --- |
 |Remove/ Add QR_Code|QR Code | unique username |
