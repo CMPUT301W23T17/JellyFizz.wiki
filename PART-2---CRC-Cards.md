@@ -1,5 +1,4 @@
-| Class: Order |
-| --- |
+
 | Responsibilities | Collaborators |
 | --- | --- |
 | Keep track of items and quantities in an order | Item |
