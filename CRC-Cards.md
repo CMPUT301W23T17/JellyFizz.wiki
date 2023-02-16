@@ -33,6 +33,8 @@
 |Store visual representation of QR code | | 
 |Store player’s comment on QR codes| | 
 |Mode for recorded data (Public, private)| | 
+|Hold scoring system | |
+
 
 # Player_Profile
 
