@@ -2,7 +2,7 @@
 > A meeting session with the assigned TA in CSC B-43.
 
 **Attendance:**
-> All but Hrishit (hrishit-boop) were present.
+> All but Hrishit (hrishit-boop) were not present.
 
 **Topics discussed:**
 > Demolished the idea of having two teams (Back-end and Front-end) and agreed on having everyone focus on doing the back-end from the start (App functionalities over design).
