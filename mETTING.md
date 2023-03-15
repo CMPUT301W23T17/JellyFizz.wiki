@@ -1,20 +1,20 @@
 **Opening:**
-> The meeting had been organized since the beginning of the course. It was held at the CSC building in room CSC B-02. The meeting was called by the TA overseeing the group.
+> A meeting session with the assigned TA in CSC B-43.
 
 **Attendance:**
-> All members, but Hrishit is not present
+> All but Hrishit (hrishit-boop) were not present.
 
-**Topics discussed from the previous meeting:**
-> Discussed project part 1.
-
-**New Topics:**
-> The group discussed how the work for project part 2 would be separated amongst ourselves. CRC cards were nearly complete at this time as the group did it in a previous meeting. MasterMatt, hrishit-boop, and Iniolu were assigned to complete the product backlog, while Cinguinique Erquette, kyle-quach, and QuinNguyen02 were assigned the User Interface Mockups and Storyboard Sequences.
-
-**Additions to the Agenda:**
-> No additions were raised
+**Topics discussed:**
+> - Checking app with the TA for the haft-way checkpoint
+- Re-design the UML 
+- Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
+- Distribute the work for next meeting with the TA
+- Update with TA about the contribution of themselves to the group
+- Update with TA the challenges that each one facing working at a team
+- Confirm with the TA in the procces of grading performance of each member in a group
 
 **Adjournment:**
-> Group decided on time for next meeting which will be held offline.
+> All members should be done their part of the Player class by friday. If there might be a delay, the team should be notified on discord
 
 **Meeting submitted by:**
-> Kyle Quach
+> Matthew
