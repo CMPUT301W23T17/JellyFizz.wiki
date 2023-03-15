@@ -18,4 +18,5 @@
 
 **Meeting submitted by:**
 > Kyle Quach
+**Work for this week:**
 ![](https://cdn.discordapp.com/attachments/1061464057355440245/1085385702004498443/IMG_0822.jpg)
