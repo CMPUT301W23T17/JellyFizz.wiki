@@ -2,7 +2,7 @@
 > A meeting session with the assigned TA in CSC B-43.
 
 **Attendance:**
-> All but Hrishit (hrishit-boop) were not present.
+> All but Hrishit (hrishit-boop) were present.
 
 **Topics discussed:**
 - Checking app with the TA for the haft-way checkpoint
