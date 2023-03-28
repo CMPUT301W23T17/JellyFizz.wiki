@@ -1,8 +1,8 @@
 **Opening:**
-> A meeting session with the assigned TA in CSC B-43.
+> A meeting session with the assigned TA in CSC B-02.
 
 **Attendance:**
-> All but Hrishit (hrishit-boop) were present.
+> All members were present
 
 **Topics discussed:**
 - Checking with the TA how many percentages of the app have been done, what we are still struggling
