@@ -10,4 +10,4 @@
 
 [21st-March-2023](https://github.com/CMPUT301W23T17/JellyFizz/wiki/Team-Meeting-21st-March-2023)
 
-[28th-March-2023]
+[28th-March-2023](https://github.com/CMPUT301W23T17/JellyFizz/wiki/Team-Meeting-March-28th-2023)
