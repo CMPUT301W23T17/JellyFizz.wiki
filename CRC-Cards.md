@@ -1,18 +1,19 @@
+
 # MainActivity
 | Responsibilities | Collaborators |
 | --- | --- |
 |Check if user has created an account before on this specific device|HomepageFragment|
-|Create navigation bar, changing fragment|MapFragment|
-||SearchFragment|
-||PlayerProfileFragment|
-||RankingFragment|
+|Create navigation bar, changing fragment|MapFragment()|
+||SearchFragment()|
+||PlayerProfileFragment()|
+||RankingFragment()|
 
 
 # loginActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
 |Set and get owner name|MainActivity |
-|Get owner’s email and owner’s phone number||
+|Get owner’s email and owner’s phone number)||
 |Handle expectation from owner input| |
 
 
@@ -199,5 +200,6 @@
 | Convert a string into hexadecimal representation| PlayerProfileFragment |
 | Convert a string into hexadecimal representation| qrCodeList|
 | Convert a string into hexadecimal representation| CodeDetailsFragment |
+
 
 
