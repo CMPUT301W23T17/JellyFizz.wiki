@@ -2,17 +2,17 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |Check if user has created an account before on this specific device|HomepageFragment|
-|Create navigation bar, changing fragment|MapFragment()|
-||SearchFragment()|
-||PlayerProfileFragment()|
-||RankingFragment()|
+|Create navigation bar, changing fragment|MapFragment|
+||SearchFragment|
+||PlayerProfileFragment|
+||RankingFragment|
 
 
 # loginActivity 
 | Responsibilities | Collaborators |
 | --- | --- |
 |Set and get owner name|MainActivity |
-|Get owner’s email and owner’s phone number)||
+|Get owner’s email and owner’s phone number||
 |Handle expectation from owner input| |
 
 
@@ -168,4 +168,36 @@
 | Get the list of player from database and sort the list |  Ranking Fragment |
 
 # Rank Adapter
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display each player in the list| Ranking Fragment |
+| Show owner ranking in both ranking type | Ranking Fragment |
+
+# Ranking Fragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display the ranking of total score or highest code of all player ( with their name and points)| MainActivity |
+| Create two button to handle two type of ranking | LogInActivity |
+| Show owner ranking in both ranking type | OtherPlayerFragment |
+| See other player profile by clicking an item | |
+
+# Search
+| Responsibilities | Collaborators |
+| --- | --- |
+| Search player by username | Firebase Firestore |
+
+# Search Fragment
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display matching player in terms of list| Search Fragment|
+| Allow user to see other player profile on click| Other player profile fragment|
+
+# Sha Generator
+| Responsibilities | Collaborators |
+| --- | --- |
+| Convert a string into binary representation| NewCodeActivity |
+| Convert a string into hexadecimal representation| PlayerProfileFragment |
+| Convert a string into hexadecimal representation| qrCodeList|
+| Convert a string into hexadecimal representation| CodeDetailsFragment |
+
 
