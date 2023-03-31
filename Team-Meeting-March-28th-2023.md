@@ -20,3 +20,4 @@
 
 **Work for this week:**
 > ![](https://cdn.discordapp.com/attachments/1061464057355440245/1090434111438602241/IMG_0839.png)
+> ![](https://cdn.discordapp.com/attachments/1061464057355440245/1090434224718348298/04069CE7-2F43-4073-9F19-15029D13ACB5.jpg)
