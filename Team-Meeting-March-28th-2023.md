@@ -19,4 +19,4 @@
 > Quin Nguyen
 
 **Work for this week:**
-> ![](https://discord.com/channels/1061464056722116700/1061464057355440245)
+> ![](https://cdn.discordapp.com/attachments/1061464057355440245/1090434111438602241/IMG_0839.png)
