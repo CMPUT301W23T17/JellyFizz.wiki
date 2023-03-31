@@ -19,10 +19,4 @@
 > Quin Nguyen
 
 **Work for this week:**
-- Kyle: 
-- Quin: 
-- Dak: 
-- Hirshit: 
-- Matthew: 
-- Nic: 
-
+> ![](https://discord.com/channels/1061464056722116700/1061464057355440245)
