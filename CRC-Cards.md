@@ -3,10 +3,10 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |Check if user has created an account before on this specific device|HomepageFragment|
-|Create navigation bar, changing fragment|MapFragment()|
-||SearchFragment()|
-||PlayerProfileFragment()|
-||RankingFragment()|
+|Create navigation bar, changing fragment|MapFragment|
+||SearchFragment|
+||PlayerProfileFragment|
+||RankingFragment|
 
 
 # loginActivity 
