@@ -1,4 +1,3 @@
-UML Project Part 4 (Unrevised)
+UML Diagram
 
-![QrCodeHunterUML (1) drawio](https://user-images.githubusercontent.com/80589692/229000188-8fe6f83b-a9a1-4280-b68a-44ece0af7e71.png)
-
+![QR_Code_Hunter_UML drawio (1)](https://user-images.githubusercontent.com/80589692/229367645-5db3fb78-bea7-4b38-8f1f-a44dc9f533cd.png)
