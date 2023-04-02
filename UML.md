@@ -1,3 +1,1 @@
-UML Diagram
-
-![QR_Code_Hunter_UML drawio (1)](https://user-images.githubusercontent.com/80589692/229367645-5db3fb78-bea7-4b38-8f1f-a44dc9f533cd.png)
+![QR_Code_Hunter_UML drawio (2)](https://user-images.githubusercontent.com/80589692/229368511-25defdfd-007a-4dd8-98b1-968410b7fe68.png)
