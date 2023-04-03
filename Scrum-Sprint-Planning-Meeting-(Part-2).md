@@ -2,13 +2,13 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
--Checking app with the TA for the haft-way checkpoint
--Re-design the UML
--Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
--Distribute the work for next meeting with the TA
--Update with TA about the contribution of themselves to the group
--Update with TA the challenges that each one facing working at a team
--Confirm with the TA in the process of grading performance of each member in a group
+- Checking app with the TA for the haft-way checkpoint
+- Re-design the UML
+- Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
+- Distribute the work for next meeting with the TA
+- Update with TA about the contribution of themselves to the group
+- Update with TA the challenges that each one facing working at a team
+- Confirm with the TA in the process of grading performance of each member in a group
  
 
 ## Sprint Retrospective
@@ -18,13 +18,13 @@
 - Each member should be mindful of managing their time so that the team can backup for them to deliver the work on time.
 ## Sprint Review
 ### Work completed
--Checking app with the TA for the haft-way checkpoint
--Re-design the UML (partially)
--Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
--Distribute the work for next meeting with the TA
--Update with TA about the contribution of themselves to the group
--Update with TA the challenges that each one facing working at a team
--Confirm with the TA in the process of grading performance of each member in a group
+- Checking app with the TA for the haft-way checkpoint
+- Re-design the UML (partially)
+- Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
+- Distribute the work for next meeting with the TA
+- Update with TA about the contribution of themselves to the group
+- Update with TA the challenges that each one facing working at a team
+- Confirm with the TA in the process of grading performance of each member in a group
 
 ### Work not completed
 - UML will be delayed to finish at the end of the project
@@ -48,7 +48,7 @@
 - Testing Homepages, Searching, Ranking, Player Profile.
 - Fix the bugs that have been raised in Discord.
 - Fixing the navigation bar
--Distribute the work for next meeting with the TA
+- Distribute the work for next meeting with the TA
 
 ### Work not completed
 - There is still some error in displaying the list of QRcode.
