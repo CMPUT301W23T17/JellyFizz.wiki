@@ -2,14 +2,10 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Demo app with the TA for the haft-way checkpoint
-- Re-design the UML
-- Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
-- Distribute the work for next meeting with the TA
-- Update with TA about the contribution of themselves to the group
-- Update with TA the challenges that each one facing working at a team
-- Confirm with the TA in the process of grading performance of each member in a group
- 
+- Re-design the UML (Quin)
+- Add ranking for highest code. (Kyle)
+- Finishing all the test for UI (The other members)
+- Fixing the Navigation Bar (Hrishit)
 
 ## Sprint Retrospective
 ### What went well ?
@@ -19,7 +15,8 @@
 ## Sprint Review
 ### Work completed
 - Checking app with the TA for the haft-way checkpoint
-- Re-design the UML (partially)
+- Re-design the UML
+- Add ranking for highest code 
 - Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
 - Distribute the work for next meeting with the TA
 - Update with TA about the contribution of themselves to the group
@@ -28,14 +25,15 @@
 
 ### Work not completed
 - UML will be delayed to finish at the end of the project
+- Finishing all the test for UI
 
 # SPRINT 6: March 20 - March 26
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Testing Homepages, Searching, Ranking, Player Profile.
+- Testing Homepages (Hrishit), Searching(Daniel), Ranking (Kyle), Player Profile.(Nic), Delete Button (Quin), Log In (Matthew)
 - Fix the bugs that have been raised in Discord.
-- Fixing the navigation bar raised by the TA 
+- Fixing the navigation bar raised by the TA (Kyle,)
 
 ## Sprint Retrospective
 ### What went well ?
@@ -52,17 +50,17 @@
 
 ### Work not completed
 - There is still some error in displaying the list of QRcode.
-- Testing Homepages.
+- Testing Homepages, Player Profile, Searching.
 
 # SPRINT 7: March 17 - April 2
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Keep looking all error in the app and fix them
-- Update UML, Storyboard screen descriptions, Storyboard use case flows, CRC Cards, JavaDocs
-- Create more tests if needed. 
-- Practice the presentation in front of the team
-- Clean the code that doesn’t needed 
+- Keep looking all error in the app and fix them (Quin, Matthew)
+- Update UML (Nic), Storyboard screen descriptions (Kyle), Storyboard use case flows (Kyle), CRC Cards (Quin, Kyle), JavaDocs (Quin)
+- Create more tests if needed. (Quin)
+- Practice the presentation in front of the team (Kyle)
+- Clean the code that doesn’t needed (Quin, Kyle)
 
 ## Sprint Retrospective
 ### What went well ?
