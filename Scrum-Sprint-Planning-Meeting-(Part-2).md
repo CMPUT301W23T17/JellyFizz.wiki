@@ -2,10 +2,12 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Re-design the UML (Quin)
-- Add ranking for highest code. (Kyle)
-- Finishing all the test for UI (The other members)
-- Fixing the Navigation Bar (Hrishit)
+- Quin: Re-design the UML, function to remove QrCode (US 01.03.01), update database to also store current highest code 
+- Kyle: Add ranking for highest code (US 07.02.01)
+- Matthew: Create QrCode list for players, show highest, lowest QrCode (US 01.04.01) 
+- Nic: Finish UI for the QrCode profile, function to fetch from database
+- Daniel: Finishing UI and function for other player fragment
+- Hirshit: Doing the test for navigation bar 
 
 ## Sprint Retrospective
 ### What went well ?
@@ -32,6 +34,7 @@
 
 ## User Stories Planned and Assigned 
 - Testing Homepages (Hrishit), Searching(Daniel), Ranking (Kyle), Player Profile.(Nic), Delete Button (Quin), Log In (Matthew)
+- Quin: Implement dialog for comment section showing comment of all players already scanned the code
 - Fix the bugs that have been raised in Discord.
 - Fixing the navigation bar raised by the TA (Kyle,)
 
@@ -57,8 +60,9 @@
 
 ## User Stories Planned and Assigned 
 - Keep looking all error in the app and fix them (Quin, Matthew)
+- Quin: Write test for code details fragment, comment section 
+- Matthew: Write test for code list fragment, insert QrCodes
 - Update UML (Nic), Storyboard screen descriptions (Kyle), Storyboard use case flows (Kyle), CRC Cards (Quin, Kyle), JavaDocs (Quin)
-- Create more tests if needed. (Quin)
 - Practice the presentation in front of the team (Kyle)
 - Clean the code that doesn’t needed (Quin, Kyle)
 
