@@ -76,3 +76,30 @@
 - The implementation of scanner wasn't done
 - The function to add/remove QrCode didn't work
 - The function to find all nearby QrCode didn't work, couldn't find nearby QrCodes
+
+# SPRINT 4: March 4 - March 13
+## PLanning Meeting 
+
+## User Stories Planned and Assigned 
+- Quin: Work on implementing function to find all nearby QrCode and display it on maps, implemeting function to add QrCode, check for duplicated code, help fix the activity of adding new code in scanner, fix function to get current owner in login activity, implement function for showing ranking of all players, structuring database, work partially on UML
+- Matthew: Work on implementing the login page, distribute information from login page to all fragments, implement function to get highest and lowest QrCode of a player, design UI for login fragment, structuring database
+- Daniel: Work on implementing the UI for searching and function to search user by name, implement update rank for all players when add new code
+- Nic: Work on implementing the UI ranking, implement scanner and blend it with activity of adding new code, implement get current location for scanner, function to transfer between image to bitmap to string and vice versa
+- Kyle: Fix UI to make them responsive, merge and solve conflict of all QrCode and Player class, including test, work partially on UML, implement how-to-play dialog fragment and its UI
+- Hirshit: Work on implementing scanner, do location service 
+
+## Sprint Retrospective
+### What went well ?
+- Most work are done to meet the requirement of the half-way checkpoint
+- All main fragments works good enough
+### What could be improved ?
+- We should distribute the work better such that members don't have to rush near to the end
+- Member should announce other teammates in advance if they couldn't finish work on time
+
+## Sprint Review
+### Work completed
+- Search fragment, google maps, user-profile, ranking and homepage are done
+- User can search for nearby QrCode and be able to add new code into their profile
+- User can see their current ranking, total code scanned and total score in their profile
+### Work not completed
+- We haven't deal with all the button listener for the homage fragment and user-profile fragment
