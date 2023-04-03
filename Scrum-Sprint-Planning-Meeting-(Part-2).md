@@ -2,7 +2,7 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Checking app with the TA for the haft-way checkpoint
+- Demo app with the TA for the haft-way checkpoint
 - Re-design the UML
 - Listing all the bugs to be fixed on the app, and questions to ask the client (The profs)
 - Distribute the work for next meeting with the TA
@@ -45,13 +45,14 @@
 
 ## Sprint Review
 ### Work completed
-- Testing Homepages, Searching, Ranking, Player Profile.
+- Testing Searching, Ranking, Player Profile.
 - Fix the bugs that have been raised in Discord.
 - Fixing the navigation bar
 - Distribute the work for next meeting with the TA
 
 ### Work not completed
 - There is still some error in displaying the list of QRcode.
+- Testing Homepages.
 
 # SPRINT 7: March 17 - April 2
 ## PLanning Meeting 
@@ -65,7 +66,7 @@
 
 ## Sprint Retrospective
 ### What went well ?
-- The work has been done earlier than the deadline so the team has more time to test the app.We manage to fix all the bugs that have been raised on Discord.
+- The work has been done earlier than the deadline so the team has more time to test the app. We manage to fix all the bugs that have been raised on Discord.
 ### What could be improved ?
 - Some members should write more comments for their code so that other members can debug them easier.
 
