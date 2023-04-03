@@ -6,7 +6,7 @@
 - Kyle: Add ranking for highest code (US 07.02.01)
 - Matthew: Create QrCode list for players, show highest, lowest QrCode (US 01.04.01) 
 - Nic: Finish UI for the QrCode profile, function to fetch from database
-- Daniel: Finishing UI and function for other player fragment
+- Daniel: Finishing UI and function for other player fragment (US 01.07.01)
 - Hirshit: Doing the test for navigation bar 
 
 ## Sprint Retrospective
