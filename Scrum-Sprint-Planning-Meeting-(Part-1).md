@@ -84,7 +84,7 @@
 - Quin: Work on implementing function to find all nearby QrCode and display it on maps (US 05.02.01), implemeting function to add QrCode (US 01.01.01, US 08.02.01, US 08.01.01), check for duplicated code, update total score (US 01.05.01), total coded scanned (US 01.06.01) help fix the activity of adding new code in scanner, fix function to get current owner in login activity, implement function for showing ranking of all players (US 07.01.01), structuring database, work partially on UML 
 - Matthew: Work on implementing the login page (US 04.02.01), distribute information from login page to all fragments, implement function to get highest and lowest QrCode of a player, design UI for login fragment, structuring database
 - Daniel: Work on implementing the UI for searching and function to search user by name (US 05.01.01), implement update rank for all players when add new code
-- Nic: Work on implementing the UI ranking, implement scanner and blend it with activity of adding new code, (US 02.01.01, US 02.02.01) implement get current location for scanner, function to transfer between image to bitmap to string and vice versa (US 09.01.01).
+- Nic: Work on implementing the UI ranking, implement scanner and blend it with activity of adding new code, (US 02.01.01, US 02.02.01, US 08.02.01) implement get current location for scanner, function to transfer between image to bitmap to string and vice versa (US 09.01.01).
 - Kyle: Fix UI to make them responsive, merge and solve conflict of all QrCode and Player class, including test, work partially on UML, implement how-to-play dialog fragment and its UI (US 04.01.01)
 - Hirshit: Work on implementing scanner, do location service 
 
