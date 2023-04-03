@@ -2,7 +2,7 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Quin: Re-design the UML, function to remove QrCode (US 01.03.01), update database to also store current highest code 
+- Quin: Re-design the UML, function to remove QrCode (US 01.03.01), update database to also store current highest code, implement dialog for nearby QrCode when click on marker
 - Kyle: Add ranking for highest code (US 07.02.01)
 - Matthew: Create QrCode list for players, show highest, lowest QrCode (US 01.04.01) 
 - Nic: Finish UI for the QrCode profile, function to fetch from database
