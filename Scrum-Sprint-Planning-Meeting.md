@@ -62,12 +62,14 @@
 ### What went well ?
 - All the UI was done and pushed to main branch
 - The search bar for google map works perfectly, can find and suggest locations within Edmonton easily
+- Navigation bar was done, can move between fragments easily
 ### What could be improved ?
 - The workload is still not heavy enough, our pace is quite slow compared to other groups
 - We should be more active in taking more tasks
 
 ## Sprint Review
 ### Work completed
+- Navigation bar was done, can move between fragments
 - Search bar for google map
 - All UI for homepage, user profile, maps and congrats page after scan code successfully
 ### Work not completed
