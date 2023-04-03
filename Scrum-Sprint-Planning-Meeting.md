@@ -1,5 +1,5 @@
 # SPRINT 1: February 6 - February 14
-## PLanning Meeting 
+## Planning Meeting 
 
 ## User Stories Planned and Assigned 
 - User stories was weighted on the importance and difficulties of each.
@@ -23,10 +23,10 @@
 - We still miss some major classes in the CRC cards 
 
 # SPRINT 2: February 14 - February 22 
-## PLanning Meeting 
+## Planning Meeting 
 
 ## User Stories Planned and Assigned 
-- Quin: Work on implementing the Google Maps, get current location, enable GPS and asked for permisison to use access location (US 06.01.01)
+- Quin: Work on implementing the Google Maps, get current location, enable GPS and asked for permission to use access location (US 06.01.01)
 - Matthew: Work on implementing the scroring system of the QrCode and write unit test
 - Daniel: Work on implementing the visual representation of the QrCode and write unit test
 - Nic: Work on implementing the naming system of the QrCode and write unit test
@@ -46,3 +46,31 @@
 - All functions relating to QrCode class were finished
 ### Work not completed
 - The implementation of camera wasn't tested yet
+
+# SPRINT 3: February 23 - March 3
+## Planning Meeting 
+
+## User Stories Planned and Assigned 
+- Quin: Work on implementing the search bar, implement place autocomplete place API and UI for maps
+- Matthew: Work on implementing function to find all nearby QrCode and display it on maps
+- Daniel: Work on implementing the UI for homepage fragment, do function to add/remove QrCode
+- Nic: Work on implementing the UI for 2 pages after we successfully scan a code
+- Kyle: Work on implementing the UI for user profile in Android studio and navigation bar
+- Hirshit: Work on implementing scanner  
+
+## Sprint Retrospective
+### What went well ?
+- All the UI was done and pushed to main branch
+- The search bar for google map works perfectly, can find and suggest locations within Edmonton easily
+### What could be improved ?
+- The workload is still not heavy enough, our pace is quite slow compared to other groups
+- We should be more active in taking more tasks
+
+## Sprint Review
+### Work completed
+- Search bar for google map
+- All UI for homepage, user profile, maps and congrats page after scan code successfully
+### Work not completed
+- The implementation of scanner wasn't done
+- The function to add/remove QrCode didn't work
+- The function to find all nearby QrCode didn't work, couldn't find nearby QrCodes
