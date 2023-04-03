@@ -23,6 +23,8 @@
 - We still miss some major classes in the CRC cards 
 
 
+
+
 # SPRINT 2: February 14 - February 22 
 ## PLanning Meeting 
 
