@@ -1,5 +1,5 @@
 # SPRINT 5: March 13 - March 19
-## PLanning Meeting 
+## Planning Meeting 
 
 ## User Stories Planned and Assigned 
 - Quin: Re-design the UML, function to remove QrCode (US 01.03.01), update database to also store current highest code, implement dialog for nearby QrCode when click on marker
@@ -30,11 +30,12 @@
 - Finishing all the test for UI
 
 # SPRINT 6: March 20 - March 26
-## PLanning Meeting 
+## Planning Meeting 
 
 ## User Stories Planned and Assigned 
 - Testing Homepages (Hrishit), Searching(Daniel), Ranking (Kyle), Player Profile.(Nic), Delete Button (Quin), Log In (Matthew)
 - Quin: Implement dialog for comment section showing comment of all players already scanned the code
+- Matthew: Implement listener on multiple delete, show QrCode profile on click
 - Fix the bugs that have been raised in Discord.
 - Fixing the navigation bar raised by the TA (Kyle,)
 
