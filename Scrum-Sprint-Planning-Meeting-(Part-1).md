@@ -28,8 +28,8 @@
 ## User Stories Planned and Assigned 
 - Quin: Work on implementing the Google Maps, get current location, enable GPS and asked for permission to use access location (US 06.01.01)
 - Matthew: Work on implementing the scroring system of the QrCode and write unit test
-- Daniel: Work on implementing the visual representation of the QrCode and write unit test
-- Nic: Work on implementing the naming system of the QrCode and write unit test
+- Daniel: Work on implementing the visual representation of the QrCode and write unit test (US 02.06.01)
+- Nic: Work on implementing the naming system of the QrCode and write unit test (US 02.05.01)
 - Kyle: Work on implementing the SHA-256 generator and write unit test
 - Hirshit: Work on implementing camera  
 
@@ -55,7 +55,7 @@
 - Matthew: Work on implementing function to find all nearby QrCode and display it on maps
 - Daniel: Work on implementing the UI for homepage fragment, do function to add/remove QrCode
 - Nic: Work on implementing the UI for 2 pages after we successfully scan a code
-- Kyle: Work on implementing the UI for user profile in Android studio and navigation bar
+- Kyle: Work on implementing the UI for user profile in Android studio (US 04.01.01) and navigation bar
 - Hirshit: Work on implementing scanner  
 
 ## Sprint Retrospective
@@ -81,11 +81,11 @@
 ## PLanning Meeting 
 
 ## User Stories Planned and Assigned 
-- Quin: Work on implementing function to find all nearby QrCode and display it on maps, implemeting function to add QrCode, check for duplicated code, help fix the activity of adding new code in scanner, fix function to get current owner in login activity, implement function for showing ranking of all players, structuring database, work partially on UML
-- Matthew: Work on implementing the login page, distribute information from login page to all fragments, implement function to get highest and lowest QrCode of a player, design UI for login fragment, structuring database
-- Daniel: Work on implementing the UI for searching and function to search user by name, implement update rank for all players when add new code
-- Nic: Work on implementing the UI ranking, implement scanner and blend it with activity of adding new code, implement get current location for scanner, function to transfer between image to bitmap to string and vice versa
-- Kyle: Fix UI to make them responsive, merge and solve conflict of all QrCode and Player class, including test, work partially on UML, implement how-to-play dialog fragment and its UI
+- Quin: Work on implementing function to find all nearby QrCode and display it on maps (US 05.02.01), implemeting function to add QrCode (US 01.01.01, US 08.02.01, US 08.01.01), check for duplicated code, update total score (US 01.05.01), total coded scanned (US 01.06.01) help fix the activity of adding new code in scanner, fix function to get current owner in login activity, implement function for showing ranking of all players (US 07.01.01), structuring database, work partially on UML 
+- Matthew: Work on implementing the login page (US 04.02.01), distribute information from login page to all fragments, implement function to get highest and lowest QrCode of a player, design UI for login fragment, structuring database
+- Daniel: Work on implementing the UI for searching and function to search user by name (US 05.01.01), implement update rank for all players when add new code
+- Nic: Work on implementing the UI ranking, implement scanner and blend it with activity of adding new code, (US 02.01.01, US 02.02.01) implement get current location for scanner, function to transfer between image to bitmap to string and vice versa (US 09.01.01).
+- Kyle: Fix UI to make them responsive, merge and solve conflict of all QrCode and Player class, including test, work partially on UML, implement how-to-play dialog fragment and its UI (US 04.01.01)
 - Hirshit: Work on implementing scanner, do location service 
 
 ## Sprint Retrospective
